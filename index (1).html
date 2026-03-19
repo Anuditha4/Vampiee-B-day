@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@400;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts-container">
+        <div class="floating-heart">❤️</div>
+        <div class="floating-heart">❤️</div>
+        <div class="floating-heart">❤️</div>
+        <div class="floating-heart">❤️</div>
+        <div class="floating-heart">❤️</div>
+    </div>
+
+    <!-- Landing Section -->
+    <section id="landing" class="landing-section">
+        <div class="gradient-bg"></div>
+        <div class="particles-container"></div>
+        
+        <div class="landing-content">
+            <h1 class="hero-title">
+                <span class="glow-text">Happy Birthday</span>
+                <span class="glow-text name-text">[Your Name] ❤️</span>
+            </h1>
+            <p class="hero-subtitle">A journey of our beautiful memories</p>
+            <div class="scroll-indicator">
+                <span>Scroll to continue</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memory Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="section-header">
+            <h2>Our Beautiful Moments</h2>
+            <p>Click on any memory to relive the moment</p>
+        </div>
+
+        <div class="heart-gallery">
+            <div class="heart-shape">
+                <div class="gallery-item" data-image="https://via.placeholder.com/400x400?text=Memory+1" data-caption="Our first adventure together 💕">
+                    <img src="https://via.placeholder.com/400x400?text=Memory+1" alt="Memory 1">
+                </div>
+            </div>
+            <div class="heart-shape">
+                <div class="gallery-item" data-image="https://via.placeholder.com/400x400?text=Memory+2" data-caption="Laughing until our stomachs hurt 😄">
+                    <img src="https://via.placeholder.com/400x400?text=Memory+2" alt="Memory 2">
+                </div>
+            </div>
+            <div class="heart-shape">
+                <div class="gallery-item" data-image="https://via.placeholder.com/400x400?text=Memory+3" data-caption="Sunset with you, my favorite time ✨">
+                    <img src="https://via.placeholder.com/400x400?text=Memory+3" alt="Memory 3">
+                </div>
+            </div>
+            <div class="heart-shape">
+                <div class="gallery-item" data-image="https://via.placeholder.com/400x400?text=Memory+4" data-caption="Every moment with you is special 🌹">
+                    <img src="https://via.placeholder.com/400x400?text=Memory+4" alt="Memory 4">
+                </div>
+            </div>
+            <div class="heart-shape">
+                <div class="gallery-item" data-image="https://via.placeholder.com/400x400?text=Memory+5" data-caption="Your smile brightens my world ☀️">
+                    <img src="https://via.placeholder.com/400x400?text=Memory+5" alt="Memory 5">
+                </div>
+            </div>
+            <div class="heart-shape">
+                <div class="gallery-item" data-image="https://via.placeholder.com/400x400?text=Memory+6" data-caption="Forever grateful for you 💞">
+                    <img src="https://via.placeholder.com/400x400?text=Memory+6" alt="Memory 6">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="timeline-section">
+        <div class="section-header">
+            <h2>Our Love Story</h2>
+            <p>The timeline of our beautiful journey</p>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item left">
+                <div class="timeline-date">First Day</div>
+                <div class="timeline-content">
+                    <h3>The Day We Met</h3>
+                    <p>The moment our eyes met, I knew you were someone special. You changed everything in my life. 💫</p>
+                </div>
+            </div>
+
+            <div class="timeline-item right">
+                <div class="timeline-date">Best Moment</div>
+                <div class="timeline-content">
+                    <h3>Our Best Moment</h3>
+                    <p>Standing under the stars with your hand in mine, I realized I found my forever. You are my home. 🌟</p>
+                </div>
+            </div>
+
+            <div class="timeline-item left">
+                <div class="timeline-date">Funniest Memory</div>
+                <div class="timeline-content">
+                    <h3>Laughter & Joy</h3>
+                    <p>Your laugh is contagious, your jokes are terrible, but I wouldn't want anyone else to laugh with. 😂❤️</p>
+                </div>
+            </div>
+
+            <div class="timeline-item right">
+                <div class="timeline-date">Today</div>
+                <div class="timeline-content">
+                    <h3>Your Special Day</h3>
+                    <p>Celebrating you, the most important person in my life. Here's to a year filled with endless love and happiness! 🎉</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Message Section -->
+    <section id="message" class="message-section">
+        <div class="section-header">
+            <h2>A Message For You</h2>
+        </div>
+
+        <div class="message-container">
+            <div class="floating-heart-large">❤️</div>
+            <div class="floating-heart-large">❤️</div>
+            <div class="typing-animation">
+                <p id="typed-message"></p>
+                <span class="cursor"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Surprise Section -->
+    <section id="surprise" class="surprise-section">
+        <div class="surprise-content">
+            <p>One more thing...</p>
+            <button class="surprise-btn" id="surprise-btn">
+                Click for Surprise 🎁
+            </button>
+        </div>
+    </section>
+
+    <!-- Surprise Modal -->
+    <div id="surprise-modal" class="surprise-modal hidden">
+        <div class="modal-content">
+            <div class="modal-hearts">
+                <span class="modal-heart">❤️</span>
+                <span class="modal-heart">❤️</span>
+                <span class="modal-heart">❤️</span>
+            </div>
+            <h2>You Mean Everything To Me</h2>
+            <p>Happy Birthday to the love of my life!</p>
+            <p>Thank you for being the most amazing person.</p>
+            <p>I love you more than words can express. 💕</p>
+            <button class="close-modal" id="close-modal">Close</button>
+        </div>
+    </div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Modal for Gallery Images -->
+    <div id="image-modal" class="image-modal hidden">
+        <div class="modal-image-content">
+            <span class="close-image-modal">&times;</span>
+            <img id="modal-image" src="" alt="">
+            <p id="modal-caption"></p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Made with love ❤️ by <span class="author-name">[Your Name]</span></p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
